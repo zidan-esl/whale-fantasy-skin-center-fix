@@ -3744,6 +3744,7 @@ window.__ModuleLoader__.load({
 					element.style.zIndex = "-1";
 					element.style.pointerEvents = "none";
 					element.setAttribute("aria-hidden", "true");
+					element.setAttribute("data-dsh-skin-background-blur", "");
 					this.blurElement = element;
 					document.body.appendChild(element);
 					this.appliedBlur = null;

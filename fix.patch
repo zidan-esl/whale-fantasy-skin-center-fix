@@ -1,0 +1,45 @@
+diff --git a/files/dsh-client-ui-skin-center/lib/client.js b/files/dsh-client-ui-skin-center/lib/client.js
+index 928424a..73c7b1a 100644
+--- a/files/dsh-client-ui-skin-center/lib/client.js
++++ b/files/dsh-client-ui-skin-center/lib/client.js
+@@ -3744,6 +3744,7 @@ window.__ModuleLoader__.load({
+ 					element.style.zIndex = "-1";
+ 					element.style.pointerEvents = "none";
+ 					element.setAttribute("aria-hidden", "true");
++					element.setAttribute("data-dsh-skin-background-blur", "");
+ 					this.blurElement = element;
+ 					document.body.appendChild(element);
+ 					this.appliedBlur = null;
+diff --git a/files/whale-fantasy/patches.css b/files/whale-fantasy/patches.css
+index 532ee0a..5dd0d19 100644
+--- a/files/whale-fantasy/patches.css
++++ b/files/whale-fantasy/patches.css
+@@ -307,6 +307,28 @@ body > #root {
+   z-index: 2;
+ }
+ 
++/* ── 0c · 皮肤中心背景控制适配 ─────────────────────────────────────────────
++   皮肤中心的「背景模糊」在 body 下插一个 z-index:-1 的固定 backdrop-filter 层；
++   但上面的 ff-lift 已把视频抬到 z-index:1、#root 抬到 2。模糊层在视频下面，
++   backdrop-filter 只能糊它后面的内容，所以原样空转。skin-center 给这个层加了
++   data-dsh-skin-background-blur；把它也抬到 1（同层、DOM 里排在背景层之后），
++   它就能糊到视频而不碰 #root 里的界面。
++   皮肤中心的「背景遮挡」只会往 body 写 --dsw-skin-scrim（0..1）。蓝色幻想等皮肤
++   自己用这个变量换算 token，鲸鱼娘原来完全没读；这里在视频层末尾补一层同色纱，
++   0 完全无感、越大视频越淡，和皮肤中心对滑杆的说明一致。 */
++body > [data-dsh-skin-background-blur] {
++  z-index: 1 !important;
++}
++
++body [data-dsh-skin-layer='background']::after {
++  content: '';
++  position: absolute;
++  inset: 0;
++  pointer-events: none;
++  background-color: #05070D;
++  opacity: var(--dsw-skin-scrim, 0);
++}
++
+ /* ── 1 · 地面 = 一层夜，不是一堵墙 ─────────────────────────────────────────
+    引擎默认给画布铺不透明的 --sk-ground（视频层 z-index -2、画布 -1，会被整块盖死），
+    侧栏与详情栏同理刷成实色墙。这里三处全部让路：地面只留 12% 的夜，墙直接归零 ——
