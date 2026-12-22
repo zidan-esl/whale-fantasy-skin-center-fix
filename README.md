@@ -69,3 +69,7 @@ cp files/dsh-client-ui-skin-center/lib/client.js ~/.dsh/profiles/desktop/node_mo
   「验证完整性」会报异常，**不要点自动修复**，否则会从市场重新下载并冲掉补丁。
 - 皮肤或皮肤中心更新/重装会覆盖这两处修改；到时候从本仓库再 `cp` 一次即可。
 - 这是本地补丁，未提交给上游仓库。
+
+## 许可与署名
+
+第三方文件与许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 及 `LICENSES/`。
