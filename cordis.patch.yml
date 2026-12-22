@@ -1,0 +1,9 @@
+# Bundle layer for dsh-whale-fantasy-skin-center-fix.
+#
+# On activation the host half copies the bundled Whale Girl skin into
+# $DSH_HOME/skins/whale-fantasy (a first install also selects it), and the
+# client half adds the small CSS/DOM bridge that makes skin-center's background
+# blur and background occlusion controls work for that skin.
+- insert:
+    - id: whale-fantasy-skin-center-fix
+      name: dsh-whale-fantasy-skin-center-fix

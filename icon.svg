@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Whale Girl skin compatibility">
+  <defs>
+    <linearGradient id="whale" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A7BFF"/>
+      <stop offset="1" stop-color="#39FFD1"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="#05070D"/>
+  <rect x="6" y="6" width="116" height="116" rx="21" fill="none" stroke="#1E3A6B" stroke-width="2"/>
+  <path d="M22 74c7-18 24-28 42-28 18 0 30 11 39 28-9 16-24 26-41 26-19 0-32-10-40-26Z" fill="url(#whale)"/>
+  <path d="M97 73c6-8 12-11 20-13-4 6-6 11-4 17 4 2 8 3 12 2-6 8-17 13-27 12Z" fill="#3A7BFF"/>
+  <circle cx="68" cy="60" r="3.5" fill="#39FFD1"/>
+  <path d="M48 57c7-6 15-9 24-10" fill="none" stroke="#E8F1FF" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M33 28h20M33 36h11M83 92h12M89 84h10" fill="none" stroke="#39FFD1" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+  <path d="M104 32l5 5M109 32l-5 5M22 96l4 4M26 96l-4 4" fill="none" stroke="#6E82A1" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Whale Girl · The Unreached (skin-center fix)",
+    "description": "Installs the Whale Girl skin and makes skin-center's background blur and background occlusion controls work with its video background.",
+    "detail": "docs/DETAIL.md"
+  }
+}
