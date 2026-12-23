@@ -14,7 +14,7 @@
 
 - DSH 0.3.0-rc.4 或更新的 0.3.x
 - 已启用 `@linxin666/dsh-client-ui-skin-center`（按 0.4.33 验证）
-- 如果仓库还是 **private**，那台电脑需要有这个仓库的 Git 访问凭据；要发给别人用，得把仓库改成 public
+- 仓库是 public，拿到地址的电脑不需要登录 GitHub 就能安装
 
 首次激活时，它会把鲸鱼娘 1.0.0 的完整皮肤复制到 `$DSH_HOME/skins/whale-fantasy`，并把 `skin-center-active.json` 里的 `active` 设成 `whale-fantasy`。这个自动选中只做一次：以后你切换到别的皮肤，重新加载不会再被改回来。装完刷新 DSH 页面；如果页面没拿到新客户端模块，重启 DSH。
 
